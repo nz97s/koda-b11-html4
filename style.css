@@ -19,15 +19,16 @@ div.content {
 
 div.col {
   background-color: white;
-  border-left: 1px solid black;
+  border: 1px solid black;
   height: 100%;
-  width: 500px;
+  width: 400px;
   position: absolute;
   top: 0;
   right: 0;
 }
 
 div.row {
+  border-bottom: 1px solid black;
   border-top: 1px solid black;
   width: 100%;
   height: 200px;
